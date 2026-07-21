@@ -1,4 +1,4 @@
-# 🇮🇳 Digital Generation 2047
+# Digital Generation 2047
 
 A futuristic website built for the **Website Designing Event** based on the theme:
 
@@ -38,42 +38,6 @@ The project presents a vision of how India could become a fully digital, smart, 
 
 ---
 
-## 📂 Project Structure
-
-```
-Digital-Generation-2047/
-│
-├── index.html
-├── about.html
-├── css/
-│   ├── style.css
-│   ├── animations.css
-│   └── responsive.css
-│
-├── js/
-│   ├── main.js
-│   ├── animations.js
-│   └── particles.js
-│
-├── assets/
-│   ├── images/
-│   ├── icons/
-│   ├── videos/
-│   └── fonts/
-│
-├── pages/
-│   ├── smart-city.html
-│   ├── ai.html
-│   ├── education.html
-│   ├── healthcare.html
-│   ├── sustainability.html
-│   └── contact.html
-│
-└── README.md
-```
-
----
-
 ## 🎯 Theme
 
 Imagine India in **2047**:
@@ -101,11 +65,11 @@ Coming Soon...
 ## 👥 Team
 
 Team Members:
-- Member 1
-- Member 2
+- Tanishq Verma
+- Keshav Kishore
 
 School:
-*(School Name)*
+Adarsh World School
 
 ---
 
